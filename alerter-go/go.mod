@@ -1,6 +1,6 @@
 module github.com/juancruzgentile/cerberus/alerter-go
 
-go 1.26.10
+go 1.26.12
 
 require modernc.org/sqlite v1.61.0
 
