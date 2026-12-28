@@ -9,7 +9,7 @@
 #   - Python      >= 3.10   (solo para tests)
 #   - Compilador C (gcc o clang) con soporte C11
 #   - GNU Make    >= 4.0
-#   - Go          >= 1.26.10 (go.mod; con GOTOOLCHAIN=auto, el comando `go`
+#   - Go          >= 1.26.12 (go.mod; con GOTOOLCHAIN=auto, el comando `go`
 #                            descarga esa toolchain si la instalada es menor)
 #   - Rust/Cargo  >= 1.89   (lo exige rusqlite 0.41)
 #   - curl        (obligatorio para start/demo)
